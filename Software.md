@@ -1,4 +1,4 @@
-[Follow the video tutorial to:](https://www.youtube.com/watch?v=4SVZ68sQz5UcwudKumlMAdHcxpSubDBXS67&index=6)
+[Follow the video tutorial to see:](https://www.youtube.com/watch?v=4SVZ68sQz5UcwudKumlMAdHcxpSubDBXS67&index=6)
 
 ## Setting up the system and deploying to the Pi
 * We go through the setup and wiring of the Raspberry Pi, create a system, add GPIO and configure the pins
